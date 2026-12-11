@@ -2,11 +2,12 @@
 
 ## Team & Variant
 
-**Team:** Team 18
-**Members:** Donayeva Shakhzoda, Kenges Daler
-**Client Variant:** Variant 9 — Tenge Flow (fintech)
+- **Team:** Team 18
+- **Members:** Donayeva Shakhzoda, Kenges Daler
+- **Client Variant:** Variant 9 — Tenge Flow (fintech)
 
 ## Project Goal
+
 Build a working two-node environment (Windows and Ubuntu Linux) for Tenge Flow to:
 
 - track user logins centrally on the Linux node
@@ -31,7 +32,6 @@ Build a working two-node environment (Windows and Ubuntu Linux) for Tenge Flow t
 | `BUILD-LOG.md` | Running log of what was built, changed, and why |
 
 ## AI Declaration
-
 
 - `README.md` — Gemini used for structuring the initial project overview and formatting.
 - `docs/architecture.md` — Gemini used for drafting the initial network diagram and setup summary.
