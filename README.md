@@ -36,3 +36,10 @@ Build a working two-node environment (Windows and Ubuntu Linux) for Tenge Flow t
 - `README.md` — Gemini used for structuring the initial project overview and formatting.
 - `docs/architecture.md` — Gemini used for drafting the initial network diagram and setup summary.
 - `docs/decisions.md` — Gemini used for structuring decision comparisons and pros/cons.
+- Claude (Anthropic) was used for refining the Mermaid network diagram,
+  VirtualBox/Ubuntu/Windows setup guidance, troubleshooting (installer
+  freeze, networking, SSH), and reviewing `docs/architecture.md`.
+  All commands were run and verified by the team on our own VMs.
+
+ ` Note: the AI declaration section will be reorganized in future for better clarity and readability`
+
