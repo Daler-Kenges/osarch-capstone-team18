@@ -1,0 +1,34 @@
+win-workstation
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : fd17:625c:f037:2:486c:d536:2e9a:65ee
+   Temporary IPv6 Address. . . . . . : fd17:625c:f037:2:a0b4:474a:4d02:1f4
+   Link-local IPv6 Address . . . . . : fe80::a0fb:c464:f4d0:2656%4
+   IPv4 Address. . . . . . . . . . . : 10.0.2.15
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::2%4
+                                       10.0.2.2
+
+Ethernet adapter Ethernet 2:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::510d:5956:8921:9fc%7
+   IPv4 Address. . . . . . . . . . . : 192.168.56.10
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+
+Pinging 192.168.56.20 with 32 bytes of data:
+Reply from 192.168.56.20: bytes=32 time=2ms TTL=64
+Reply from 192.168.56.20: bytes=32 time<1ms TTL=64
+Reply from 192.168.56.20: bytes=32 time<1ms TTL=64
+Reply from 192.168.56.20: bytes=32 time=1ms TTL=64
+
+Ping statistics for 192.168.56.20:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 2ms, Average = 0ms
