@@ -1,10 +1,11 @@
+# BUILD-LOG 
+
 2026-12-12: repo structure created
 
 
 2026-12-12 (Shakhzoda): drafted README.md, architecture.md, and decisions.md for Milestone 1
 
 2026-12-13 (Daler):
-# BUILD-LOG 
 
 ## 2026-12-13 — Milestone 1: two-node network
 - Created `tf-linux-server` (Ubuntu Server 26.04.1 LTS, 2 GB RAM, 2 CPUs, 25 GB)
